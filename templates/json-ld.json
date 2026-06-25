@@ -51,6 +51,14 @@
   "worksFor": [
     {
       "@type": "Organization",
+      "name": "The Matrix.org Foundation",
+      "url": "https://matrix.org",
+      "sameAs": [
+        "https://mastodon.matrix.org/@matrix"
+      ]
+    },
+    {
+      "@type": "Organization",
       "name": "The Lost Outpost",
       "url": "https://andypiper.co.uk"
     },
@@ -82,7 +90,9 @@
     "Python",
     "History"
   ],
-  "knowsLanguage": ["English"],
+  "knowsLanguage": [
+    "English"
+  ],
   "contactPoint": {
     "@type": "ContactPoint",
     "contactType": "personal",
