@@ -38,6 +38,8 @@ const socials = [
     { name: "threads", altText: "Threads" },
     { name: "applemusic", altText: "Apple Music" },
     { name: "lastfm", altText: "Last.FM" },
+    { name: "listenbrainz", altText: "ListenBrainz" },
+    { name: "musicbrainz", altText: "MusicBrainz" },
     { name: "arena", altText: "Arena" },
     { name: "bluesky", altTest: "Bluesky" },
     { name: "bookwyrm", altTest: "Bookwyrm" },
@@ -83,6 +85,7 @@ const socials = [
     { name: "gog", altText: "GOG" },
     { name: "piefed", altText: "PieFed" },
     { name: "snac", altText: "snac" },
+    { name: "sifa", altText: "Sifa" }
 ];
 
 function shuffleArray(array) {
