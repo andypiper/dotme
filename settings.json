@@ -134,7 +134,8 @@
     "keyoxide": "https://keyoxide.org/aspe:keyoxide.org:JQTSX3JMH2G6U6UAUH5VPUP4SE",
     "snac": "https://snac.lostoutpost.uk/andy",
     "piefed": "https://piefed.world/u/andypiper",
-    "sifa": "https://sifa.id/p/andypiper.me"
+    "sifa": "https://sifa.id/p/andypiper.me",
+    "producthunt": "https://www.producthunt.com/@andypiper"
   },
   "deployment": {
     "port": 3000,

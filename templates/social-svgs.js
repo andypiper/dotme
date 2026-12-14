@@ -605,6 +605,14 @@ C213.484,200.108,212.476,198.418,210.857,197.545z"
         <path fill="none" stroke="currentColor" stroke-width="12" d="M176 47.75 208 79.75 176 111.75 144 79.75Z M80 144 112 176 80 208 48 176Z"/>
         <path fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="m152 192 24-32 24 32"/>
         </svg>`,
+  producthunt: `<svg class="social-profile-icon"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        tabindex="0"
+        focusable="true"
+        role="img" aria-label="Product Hunt">
+        <path fill="currentColor" d="M13.604 8.4h-3.405V12h3.405a1.8 1.8 0 0 0 0-3.6zM12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zm1.604 14.4h-3.405V18H7.801V6h5.803a4.2 4.2 0 0 1 0 8.4z"/>
+        </svg>`,
   gog: `<svg class="social-profile-icon"
           xmlns="http://www.w3.org/2000/svg"
           viewBox="0 0 24 30"

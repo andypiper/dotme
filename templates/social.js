@@ -85,7 +85,8 @@ const socials = [
     { name: "gog", altText: "GOG" },
     { name: "piefed", altText: "PieFed" },
     { name: "snac", altText: "snac" },
-    { name: "sifa", altText: "Sifa" }
+    { name: "sifa", altText: "Sifa" },
+    { name: "producthunt", altText: "Product Hunt" }
 ];
 
 function shuffleArray(array) {
