@@ -117,9 +117,22 @@
       }
     },
     {
-      "@type": "Organization",
-      "name": "Open Source Hardware Association",
-      "url": "https://oshwa.org/"
+      "@type": "ProgramMembership",
+      "programName": "General Member",
+      "hostingOrganization": {
+        "@type": "Organization",
+        "name": "Open Source Hardware Association",
+        "url": "https://oshwa.org/"
+      }
+    },
+    {
+      "@type": "ProgramMembership",
+      "programName": "Member",
+      "hostingOrganization": {
+        "@type": "Organization",
+        "name": "The Society for Hopeful Technologists",
+        "url": "https://hopeful.technology/"
+      }
     },
     {
       "@type": "ProgramMembership",
