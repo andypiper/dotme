@@ -180,6 +180,12 @@
         "https://mastodon.org.uk/@HackWimbledon"
       ],
       "description": "Community technology event; organiser"
+    },
+    {
+      "@type": "Organization",
+      "name": "The Society for Hopeful Technologists",
+      "url": "https://hopeful.technology/",
+      "description": "Community volunteer"
     }
   ],
   "award": [
