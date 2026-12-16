@@ -1,227 +1,234 @@
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://andypiper.me/#person",
-  "name": "Andy Piper",
-  "givenName": "Andy",
-  "familyName": "Piper",
-  "description": "Technologist, speaker, and pen plotter artist",
-  "jobTitle": [
-    "Senior Developer Relations Engineer",
-    "Freelance technologist",
-    "Pen plotter artist"
-  ],
-  "image": "https://gravatar.com/avatar/d33e6fe38426aba6431cd4e9c3609a0c6ba480813a7e2d5987170bf015d5b8c7?size=512",
+  "@type": "ProfilePage",
+  "@id": "https://andypiper.me/#profilepage",
   "url": "https://andypiper.me/",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://andypiper.me/"
-  },
-  "sameAs": [
-    "https://macaw.social/@andypiper",
-    "https://github.com/andypiper",
-    "https://www.linkedin.com/in/andypiperuk/",
-    "https://sifa.id/p/andypiper.me",
-    "https://andypiper.omg.lol/",
-    "https://instagram.com/andypiper",
-    "https://replit.com/@andypiper",
-    "https://dev.to/andypiper",
-    "https://gitlab.com/andypiper",
-    "https://codeberg.org/andypiper",
-    "https://ko-fi.com/andypiper",
-    "https://twitch.tv/andypiper",
-    "https://andypiper.medium.com/",
-    "https://soundcloud.com/andypiper",
-    "https://bandcamp.com/andypiper",
-    "https://listenbrainz.org/user/andypiper/",
-    "https://musicbrainz.org/user/andypiper",
-    "https://pixelfed.social/@andypiper",
-    "https://makertube.net/a/andypiper",
-    "https://lemmy.world/u/andypiper",
-    "https://social.lol/@andypiper",
-    "https://bookrastinating.com/user/andypiper",
-    "https://www.printables.com/@AndyPiper",
-    "https://mu.social/profile/andypiper.me",
-    "https://threads.net/@andypiper",
-    "https://g.dev/andypiper",
-    "https://hackaday.io/andypiper",
-    "https://flipboard.com/@andypiper",
-    "https://archive.org/details/@andy_piper",
-    "https://keyoxide.org/aspe:keyoxide.org:JQTSX3JMH2G6U6UAUH5VPUP4SE"
-  ],
-  "worksFor": [
-    {
-      "@type": "OrganizationRole",
-      "roleName": "Senior Developer Relations Engineer",
-      "worksFor": {
+  "name": "Andy Piper",
+  "dateModified": "2026-12-16",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://andypiper.me/#person",
+    "name": "Andy Piper",
+    "givenName": "Andy",
+    "familyName": "Piper",
+    "description": "Technologist, speaker, and pen plotter artist",
+    "jobTitle": [
+      "Senior Developer Relations Engineer",
+      "Freelance technologist",
+      "Pen plotter artist"
+    ],
+    "image": "https://gravatar.com/avatar/d33e6fe38426aba6431cd4e9c3609a0c6ba480813a7e2d5987170bf015d5b8c7?size=512",
+    "url": "https://andypiper.me/",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://andypiper.me/"
+    },
+    "sameAs": [
+      "https://macaw.social/@andypiper",
+      "https://github.com/andypiper",
+      "https://www.linkedin.com/in/andypiperuk/",
+      "https://sifa.id/p/andypiper.me",
+      "https://andypiper.omg.lol/",
+      "https://instagram.com/andypiper",
+      "https://replit.com/@andypiper",
+      "https://dev.to/andypiper",
+      "https://gitlab.com/andypiper",
+      "https://codeberg.org/andypiper",
+      "https://ko-fi.com/andypiper",
+      "https://twitch.tv/andypiper",
+      "https://andypiper.medium.com/",
+      "https://soundcloud.com/andypiper",
+      "https://bandcamp.com/andypiper",
+      "https://listenbrainz.org/user/andypiper/",
+      "https://musicbrainz.org/user/andypiper",
+      "https://pixelfed.social/@andypiper",
+      "https://makertube.net/a/andypiper",
+      "https://lemmy.world/u/andypiper",
+      "https://social.lol/@andypiper",
+      "https://bookrastinating.com/user/andypiper",
+      "https://www.printables.com/@AndyPiper",
+      "https://mu.social/profile/andypiper.me",
+      "https://threads.net/@andypiper",
+      "https://g.dev/andypiper",
+      "https://hackaday.io/andypiper",
+      "https://flipboard.com/@andypiper",
+      "https://archive.org/details/@andy_piper",
+      "https://keyoxide.org/aspe:keyoxide.org:JQTSX3JMH2G6U6UAUH5VPUP4SE"
+    ],
+    "worksFor": [
+      {
+        "@type": "OrganizationRole",
+        "roleName": "Senior Developer Relations Engineer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "The Matrix.org Foundation",
+          "url": "https://matrix.org",
+          "sameAs": [
+            "https://mastodon.matrix.org/@matrix"
+          ]
+        }
+      },
+      {
+        "@type": "OrganizationRole",
+        "roleName": "Associate Director",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Sapphire Stream",
+          "url": "https://sapphirestream.com/"
+        }
+      },
+      {
         "@type": "Organization",
-        "name": "The Matrix.org Foundation",
-        "url": "https://matrix.org",
+        "name": "The Lost Outpost",
+        "url": "https://andypiper.co.uk"
+      },
+      {
+        "@type": "Organization",
+        "name": "Forge and Craft",
+        "url": "https://forgeandcraft.co.uk",
         "sameAs": [
-          "https://mastodon.matrix.org/@matrix"
+          "https://shop.forgeandcraft.co.uk",
+          "https://metapixl.com/forgeandcraft",
+          "https://instagram.com/forgeandcraftstudio"
         ]
       }
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kingston upon Thames",
+      "addressRegion": "England",
+      "addressCountry": "GB"
     },
-    {
-      "@type": "OrganizationRole",
-      "roleName": "Associate Director",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Sapphire Stream",
-        "url": "https://sapphirestream.com/"
+    "workLocation": {
+      "@type": "Place",
+      "name": "Remote"
+    },
+    "knowsAbout": [
+      "Decentralized Web",
+      "ActivityPub",
+      "MQTT",
+      "Open Standards",
+      "Developer Relations",
+      "Public Speaking",
+      "Pen Plotter Art",
+      "3D Printing",
+      "Electronics",
+      "Python",
+      "History"
+    ],
+    "knowsLanguage": [
+      {
+        "@type": "Language",
+        "name": "English",
+        "alternateName": "en"
       }
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "personal",
+      "email": "andypiper@omg.lol"
     },
-    {
-      "@type": "Organization",
-      "name": "The Lost Outpost",
-      "url": "https://andypiper.co.uk"
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Brasenose College Oxford",
+      "sameAs": "https://en.wikipedia.org/wiki/Brasenose_College,_Oxford"
     },
-    {
-      "@type": "Organization",
-      "name": "Forge and Craft",
-      "url": "https://forgeandcraft.co.uk",
-      "sameAs": [
-        "https://shop.forgeandcraft.co.uk",
-        "https://metapixl.com/forgeandcraft",
-        "https://instagram.com/forgeandcraftstudio"
-      ]
-    }
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Kingston upon Thames",
-    "addressRegion": "England",
-    "addressCountry": "GB"
-  },
-  "workLocation": {
-    "@type": "Place",
-    "name": "Remote"
-  },
-  "knowsAbout": [
-    "Decentralized Web",
-    "ActivityPub",
-    "MQTT",
-    "Open Standards",
-    "Developer Relations",
-    "Public Speaking",
-    "Pen Plotter Art",
-    "3D Printing",
-    "Electronics",
-    "Python",
-    "History"
-  ],
-  "knowsLanguage": [
-    {
-      "@type": "Language",
-      "name": "English",
-      "alternateName": "en"
-    }
-  ],
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "contactType": "personal",
-    "email": "andypiper@omg.lol"
-  },
-  "alumniOf": {
-    "@type": "CollegeOrUniversity",
-    "name": "Brasenose College Oxford",
-    "sameAs": "https://en.wikipedia.org/wiki/Brasenose_College,_Oxford"
-  },
-  "memberOf": [
-    {
-      "@type": "ProgramMembership",
-      "programName": "Member (MBCS)",
-      "description": "Professional Member of bcs, The Chartered Institute for IT",
-      "hostingOrganization": {
+    "memberOf": [
+      {
+        "@type": "ProgramMembership",
+        "programName": "Member (MBCS)",
+        "description": "Professional Member of bcs, The Chartered Institute for IT",
+        "hostingOrganization": {
+          "@type": "Organization",
+          "name": "bcs, The Chartered Institute for IT",
+          "url": "https://www.bcs.org/"
+        }
+      },
+      {
+        "@type": "ProgramMembership",
+        "programName": "General Member",
+        "hostingOrganization": {
+          "@type": "Organization",
+          "name": "Open Source Hardware Association",
+          "url": "https://oshwa.org/"
+        }
+      },
+      {
+        "@type": "ProgramMembership",
+        "programName": "Member",
+        "hostingOrganization": {
+          "@type": "Organization",
+          "name": "The Society for Hopeful Technologists",
+          "url": "https://hopeful.technology/"
+        }
+      },
+      {
+        "@type": "ProgramMembership",
+        "programName": "General Member",
+        "hostingOrganization": {
+          "@type": "Organization",
+          "name": "Open Rights Group",
+          "url": "https://www.openrightsgroup.org/"
+        }
+      },
+      {
+        "@type": "ProgramMembership",
+        "programName": "Supporting Member",
+        "hostingOrganization": {
+          "@type": "Organization",
+          "name": "Electronic Frontier Foundation",
+          "url": "https://www.eff.org/"
+        }
+      },
+      {
+        "@type": "ProgramMembership",
+        "programName": "Supporting Member",
+        "hostingOrganization": {
+          "@type": "Organization",
+          "name": "Python Software Foundation",
+          "url": "https://www.python.org/psf/"
+        }
+      }
+    ],
+    "affiliation": [
+      {
+        "@type": "Organization",
+        "name": "Games at Work dot Biz",
+        "url": "https://gamesatwork.biz",
+        "sameAs": [
+          "https://mastodon.social/@gamesatwork_biz"
+        ],
+        "description": "Weekly technology podcast; co-host"
+      },
+      {
+        "@type": "Organization",
+        "name": "HackWimbledon",
+        "url": "https://hackwimbledon.org",
+        "sameAs": [
+          "https://mastodon.org.uk/@HackWimbledon"
+        ],
+        "description": "Community technology event; organiser"
+      },
+      {
+        "@type": "Organization",
+        "name": "The Society for Hopeful Technologists",
+        "url": "https://hopeful.technology/",
+        "description": "Community volunteer"
+      }
+    ],
+    "award": [
+      "OpenUK Generation Next (New Year Honours, 2023)",
+      "OpenUK Awards 2025 – Runner-up (Shortlisted finalist)"
+    ],
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Professional Registration",
+      "name": "Chartered IT Professional (CITP)",
+      "recognizedBy": {
         "@type": "Organization",
         "name": "bcs, The Chartered Institute for IT",
         "url": "https://www.bcs.org/"
       }
-    },
-    {
-      "@type": "ProgramMembership",
-      "programName": "General Member",
-      "hostingOrganization": {
-        "@type": "Organization",
-        "name": "Open Source Hardware Association",
-        "url": "https://oshwa.org/"
-      }
-    },
-    {
-      "@type": "ProgramMembership",
-      "programName": "Member",
-      "hostingOrganization": {
-        "@type": "Organization",
-        "name": "The Society for Hopeful Technologists",
-        "url": "https://hopeful.technology/"
-      }
-    },
-    {
-      "@type": "ProgramMembership",
-      "programName": "General Member",
-      "hostingOrganization": {
-        "@type": "Organization",
-        "name": "Open Rights Group",
-        "url": "https://www.openrightsgroup.org/"
-      }
-    },
-    {
-      "@type": "ProgramMembership",
-      "programName": "Supporting Member",
-      "hostingOrganization": {
-        "@type": "Organization",
-        "name": "Electronic Frontier Foundation",
-        "url": "https://www.eff.org/"
-      }
-    },
-    {
-      "@type": "ProgramMembership",
-      "programName": "Supporting Member",
-      "hostingOrganization": {
-        "@type": "Organization",
-        "name": "Python Software Foundation",
-        "url": "https://www.python.org/psf/"
-      }
-    }
-  ],
-  "affiliation": [
-    {
-      "@type": "Organization",
-      "name": "Games at Work dot Biz",
-      "url": "https://gamesatwork.biz",
-      "sameAs": [
-        "https://mastodon.social/@gamesatwork_biz"
-      ],
-      "description": "Weekly technology podcast; co-host"
-    },
-    {
-      "@type": "Organization",
-      "name": "HackWimbledon",
-      "url": "https://hackwimbledon.org",
-      "sameAs": [
-        "https://mastodon.org.uk/@HackWimbledon"
-      ],
-      "description": "Community technology event; organiser"
-    },
-    {
-      "@type": "Organization",
-      "name": "The Society for Hopeful Technologists",
-      "url": "https://hopeful.technology/",
-      "description": "Community volunteer"
-    }
-  ],
-  "award": [
-    "OpenUK Generation Next (New Year Honours, 2023)",
-    "OpenUK Awards 2025 – Runner-up (Shortlisted finalist)"
-  ],
-  "hasCredential": {
-    "@type": "EducationalOccupationalCredential",
-    "credentialCategory": "Professional Registration",
-    "name": "Chartered IT Professional (CITP)",
-    "recognizedBy": {
-      "@type": "Organization",
-      "name": "bcs, The Chartered Institute for IT",
-      "url": "https://www.bcs.org/"
     }
   }
 }
