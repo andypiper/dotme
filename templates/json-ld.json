@@ -4,7 +4,8 @@
   "@id": "https://andypiper.me/#profilepage",
   "url": "https://andypiper.me/",
   "name": "Andy Piper",
-  "dateModified": "2026-12-16T14:41:00+00:00",
+  "dateCreated": "2022-07-04T00:00:00+01:00",
+  "dateModified": "2026-12-17T14:41:00+00:00",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://andypiper.me/#person",
@@ -104,17 +105,53 @@
       "name": "Remote"
     },
     "knowsAbout": [
-      "Decentralized Web",
-      "ActivityPub",
-      "MQTT",
-      "Open Standards",
+      {
+        "@type": "Thing",
+        "name": "Decentralized Web",
+        "sameAs": "https://www.wikidata.org/wiki/Q30929011"
+      },
+      {
+        "@type": "Thing",
+        "name": "ActivityPub",
+        "sameAs": "https://www.wikidata.org/wiki/Q40463886"
+      },
+      {
+        "@type": "Thing",
+        "name": "MQTT",
+        "sameAs": "https://www.wikidata.org/wiki/Q10322548"
+      },
+      {
+        "@type": "Thing",
+        "name": "Open Standards",
+        "sameAs": "https://www.wikidata.org/wiki/Q681263"
+      },
       "Developer Relations",
-      "Public Speaking",
+      {
+        "@type": "Thing",
+        "name": "Public Speaking",
+        "sameAs": "https://www.wikidata.org/wiki/Q18342738"
+      },
       "Pen Plotter Art",
-      "3D Printing",
-      "Electronics",
-      "Python",
-      "History"
+      {
+        "@type": "Thing",
+        "name": "3D Printing",
+        "sameAs": "https://www.wikidata.org/wiki/Q229367"
+      },
+      {
+        "@type": "Thing",
+        "name": "Electronics",
+        "sameAs": "https://www.wikidata.org/wiki/Q11650"
+      },
+      {
+        "@type": "Thing",
+        "name": "Python",
+        "sameAs": "https://www.wikidata.org/wiki/Q28865"
+      },
+      {
+        "@type": "Thing",
+        "name": "History",
+        "sameAs": "https://www.wikidata.org/wiki/Q309"
+      }
     ],
     "knowsLanguage": [
       {
@@ -128,11 +165,35 @@
       "contactType": "personal",
       "email": "andypiper@omg.lol"
     },
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Brasenose College Oxford",
-      "sameAs": "https://en.wikipedia.org/wiki/Brasenose_College,_Oxford"
-    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Brasenose College, Oxford",
+        "url": "https://www.bnc.ox.ac.uk/",
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/Brasenose_College,_Oxford",
+          "https://www.wikidata.org/wiki/Q899030"
+        ],
+        "parentOrganization": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Oxford",
+          "url": "https://www.ox.ac.uk/",
+          "sameAs": [
+            "https://en.wikipedia.org/wiki/University_of_Oxford",
+            "https://www.wikidata.org/wiki/Q34433"
+          ]
+        }
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Oxford",
+        "url": "https://www.ox.ac.uk/",
+        "sameAs": [
+          "https://en.wikipedia.org/wiki/University_of_Oxford",
+          "https://www.wikidata.org/wiki/Q34433"
+        ]
+      }
+    ],
     "memberOf": [
       {
         "@type": "ProgramMembership",
@@ -217,19 +278,38 @@
       }
     ],
     "award": [
-      "OpenUK Generation Next (New Year Honours, 2023)",
+      "OpenUK New Year Honours List 2023 – Generation Next",
       "OpenUK Awards 2025 – Runner-up (Shortlisted finalist)"
     ],
-    "hasCredential": {
-      "@type": "EducationalOccupationalCredential",
-      "credentialCategory": "Professional Registration",
-      "name": "Chartered IT Professional (CITP)",
-      "recognizedBy": {
-        "@type": "Organization",
-        "name": "bcs, The Chartered Institute for IT",
-        "url": "https://www.bcs.org/"
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Professional Registration",
+        "name": "Chartered IT Professional (CITP)",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "bcs, The Chartered Institute for IT",
+          "url": "https://www.bcs.org/"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "degree",
+        "name": "MA (Oxon) in Modern History",
+        "about": {
+          "@type": "Thing",
+          "name": "Modern history"
+        },
+        "recognizedBy": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Oxford",
+          "url": "https://www.ox.ac.uk/",
+          "sameAs": [
+            "https://en.wikipedia.org/wiki/University_of_Oxford",
+            "https://www.wikidata.org/wiki/Q34433"
+          ]
+        }
       }
-    }
+    ]
   }
 }
-
